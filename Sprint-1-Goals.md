@@ -1,0 +1,2 @@
+- Implement data retrieve functionality including importing, parsing and storing
+- Implement the search function including generate the list and put markers on the map view
